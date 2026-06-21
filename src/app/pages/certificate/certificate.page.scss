@@ -1,0 +1,82 @@
+.certificate-page{
+
+  --background:#F4F5FA;
+}
+
+.header{
+
+  padding:20px;
+
+  display:flex;
+  align-items:center;
+
+  gap:10px;
+
+  h2{
+
+    font-size:28px;
+    font-weight:700;
+  }
+}
+
+.certificate-card{
+
+  margin:20px;
+
+  padding:40px 20px;
+
+  background:white;
+
+  border-radius:28px;
+
+  text-align:center;
+
+  box-shadow:
+    0 15px 35px rgba(108,59,255,.08),
+    0 8px 20px rgba(0,0,0,.08);
+
+  h1{
+
+    color:#6C3BFF;
+
+    font-size:34px;
+    font-weight:700;
+  }
+
+  h2{
+
+    margin-top:20px;
+
+    font-size:28px;
+  }
+
+  h3{
+
+    margin-top:15px;
+
+    color:#444;
+  }
+
+  span{
+
+    display:block;
+
+    margin-top:25px;
+
+    color:#777;
+  }
+}
+
+.button-section{
+
+  padding:20px;
+
+  ion-button{
+
+    height:55px;
+
+    margin-bottom:15px;
+
+    --border-radius:18px;
+  }
+}

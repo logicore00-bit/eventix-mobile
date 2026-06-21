@@ -1,0 +1,7 @@
+{
+  "name": "Eventix",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

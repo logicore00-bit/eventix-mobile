@@ -1,0 +1,65 @@
+<ion-content fullscreen class="qris-page">
+
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      routerLink="/pages/payment">
+
+      <ion-icon
+        name="arrow-back-outline">
+      </ion-icon>
+
+    </ion-button>
+
+    <h2>QRIS Payment</h2>
+
+  </div>
+
+  <!-- TOTAL -->
+
+  <div class="amount-card">
+
+    <p>Total Pembayaran</p>
+
+    <h1>Rp500.000</h1>
+
+  </div>
+
+  <!-- QR -->
+
+  <div class="qr-card">
+
+    <img
+      src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&data=EVENTIX_PAYMENT"
+    />
+
+    <p>Scan QR menggunakan aplikasi pembayaran</p>
+
+  </div>
+
+  <!-- COUNTDOWN -->
+
+  <div class="timer-card">
+
+    <h3>Sisa Waktu Pembayaran</h3>
+
+    <h1>14:59</h1>
+
+  </div>
+
+  <!-- BUTTON -->
+
+  <div class="bottom-section">
+
+    <ion-button
+      expand="block"
+      routerLink="/pages/my-ticket">
+
+      Saya Sudah Bayar
+
+    </ion-button>
+
+  </div>
+
+</ion-content>

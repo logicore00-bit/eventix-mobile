@@ -1,0 +1,107 @@
+ion-content{
+  --background:#F4F5FA;
+}
+
+.dashboard-page{
+  padding:20px;
+}
+
+.header{
+  padding:20px 10px;
+}
+
+.header h1{
+  font-size:38px;
+  font-weight:800;
+  color:#111;
+}
+
+.header p{
+  color:#777;
+  margin-top:8px;
+}
+
+.stats{
+  display:flex;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.stat-card{
+
+  flex:1;
+
+  background:#fff;
+
+  border-radius:24px;
+
+  padding:25px 10px;
+
+  text-align:center;
+
+  box-shadow:
+    0 20px 40px rgba(108,59,255,.10),
+    0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.stat-card h2{
+  color:#6C3BFF;
+  font-size:34px;
+  font-weight:800;
+}
+
+.stat-card span{
+  color:#666;
+}
+
+.menu-card{
+
+  background:#fff;
+
+  border-radius:24px;
+
+  padding:22px;
+
+  margin-bottom:18px;
+
+  display:flex;
+  align-items:center;
+
+  gap:15px;
+
+  box-shadow:
+    0 20px 40px rgba(108,59,255,.08),
+    0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.icon{
+  font-size:26px;
+}
+
+.menu-card h3{
+  font-size:20px;
+  font-weight:700;
+}
+
+.admin-logo{
+
+  display:flex;
+
+  justify-content:center;
+
+  padding-top:20px;
+}
+
+.admin-logo img{
+
+  width:55px;
+
+  height:auto;
+
+  filter:
+    drop-shadow(
+      0 8px 20px rgba(108,59,255,.25)
+    );
+}

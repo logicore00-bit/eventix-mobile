@@ -1,0 +1,175 @@
+.notif-page {
+
+  --background: #F4F5FA;
+
+  .header {
+
+    padding: 30px 20px;
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: #666;
+      line-height: 1.6;
+    }
+  }
+
+  .notif-list {
+    padding: 0 20px;
+  }
+
+  .notif-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 18px;
+
+    margin-bottom: 18px;
+
+    display: flex;
+
+    gap: 15px;
+
+    box-shadow:
+      0 15px 35px rgba(108,59,255,.08),
+      0 8px 20px rgba(0,0,0,.08);
+
+    .icon {
+
+      width: 55px;
+      height: 55px;
+
+      min-width: 55px;
+
+      border-radius: 18px;
+
+      background: rgba(108,59,255,.12);
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:24px;
+    }
+
+    .purple{
+      background:rgba(156,107,255,.12);
+    }
+
+    .green{
+      background:rgba(0,200,83,.12);
+    }
+
+    .content{
+
+      flex:1;
+
+      h3{
+
+        font-size:18px;
+        font-weight:700;
+
+        margin-bottom:8px;
+      }
+
+      p{
+
+        color:#666;
+
+        line-height:1.6;
+
+        margin-bottom:10px;
+      }
+
+      span{
+
+        color:#999;
+
+        font-size:13px;
+      }
+    }
+  }
+
+  .unread{
+    border-left:4px solid #6C3BFF;
+  }
+}
+
+.bottom-nav{
+
+  position:fixed;
+
+  bottom:0;
+
+  left:0;
+
+  right:0;
+
+  height:82px;
+
+  background:white;
+
+  display:flex;
+
+  justify-content:space-around;
+
+  align-items:center;
+
+  border-top-left-radius:24px;
+
+  border-top-right-radius:24px;
+
+  box-shadow:
+    0 -10px 30px rgba(0,0,0,.08);
+
+  z-index:9999;
+}
+
+.bottom-nav a{
+
+  flex:1;
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-decoration:none;
+
+  color:#888;
+
+  font-size:11px;
+
+  gap:4px;
+}
+
+.bottom-nav ion-icon{
+
+  font-size:24px;
+}
+
+.bottom-nav a.active{
+
+  color:#6C3BFF;
+
+  font-weight:700;
+}
+
+.bottom-nav a.active ion-icon{
+
+  color:#6C3BFF;
+}
+
+ion-content{
+
+  --padding-bottom:95px;
+}

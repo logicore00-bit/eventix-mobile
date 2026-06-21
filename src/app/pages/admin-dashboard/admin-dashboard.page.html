@@ -1,0 +1,96 @@
+<ion-content fullscreen class="dashboard-page">
+  <div class="admin-logo">
+
+    <img
+      src="assets/logo/icon-kecil.png"
+      alt="Eventix">
+
+  </div>
+  
+  <div class="header">
+
+    <h1>Admin Dashboard</h1>
+
+    <p>Kelola seluruh sistem Eventix</p>
+
+  </div>
+
+<div class="stats">
+
+    <div class="stat-card">
+      <h2>{{ totalUsers }}</h2>
+      <span>User</span>
+    </div>
+
+    <div class="stat-card">
+      <h2>{{ totalEvents }}</h2>
+      <span>Event</span>
+    </div>
+
+    <div class="stat-card">
+      <h2>{{ totalTickets }}</h2>
+      <span>Tiket</span>
+    </div>
+
+    <div class="stat-card">
+      <h2>{{ totalCheckins }}</h2>
+      <span>Checkin</span>
+    </div>
+
+    <div class="stat-card">
+      <h2>{{ totalCertificates }}</h2>
+      <span>Sertifikat</span>
+    </div>
+  </div>
+
+  <div
+    class="menu-card"
+    routerLink="/pages/admin-events">
+
+    <div class="icon">🎫</div>
+
+    <h3>Kelola Event</h3>
+
+  </div>
+
+  <div
+    class="menu-card"
+    routerLink="/pages/admin-users">
+
+    <div class="icon">👥</div>
+
+    <h3>Kelola User</h3>
+
+  </div>
+
+  <div
+    class="menu-card"
+    routerLink="/pages/admin-scanner">
+
+    <div class="icon">📷</div>
+
+    <h3>Scan Tiket</h3>
+
+  </div>
+
+  <div
+    class="menu-card"
+    routerLink="/pages/admin-lucky-draw">
+
+    <div class="icon">🎁</div>
+
+    <h3>Lucky Draw</h3>
+
+  </div>
+
+  <div
+    class="menu-card"
+    routerLink="/pages/admin-certificates">
+
+    <div class="icon">📜</div>
+
+    <h3>Sertifikat</h3>
+
+  </div>
+
+</ion-content>

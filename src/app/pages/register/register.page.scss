@@ -1,0 +1,99 @@
+.register-page{
+
+  --background:#F4F5FA;
+}
+
+.container{
+
+  padding:40px 24px;
+}
+
+.logo-section{
+
+  text-align:center;
+
+  margin-top:30px;
+
+  margin-bottom:30px;
+}
+
+.logo-section img{
+
+  width:220px;
+
+  height:auto;
+}
+
+.header{
+
+  margin-bottom:25px;
+}
+
+.header h1{
+
+  font-size:32px;
+
+  font-weight:700;
+
+  margin-bottom:10px;
+
+  color:#111;
+}
+
+.header p{
+
+  color:#666;
+
+  line-height:1.7;
+}
+
+ion-item{
+
+  --background:white;
+
+  border-radius:16px;
+
+  margin-bottom:18px;
+
+  --padding-start:18px;
+
+  box-shadow:
+    0 12px 30px rgba(108,59,255,.08),
+    0 6px 15px rgba(0,0,0,.08);
+}
+
+ion-input{
+
+  height:55px;
+}
+
+ion-button{
+
+  margin-top:15px;
+
+  --background:#6C3BFF;
+
+  height:55px;
+
+  --border-radius:16px;
+
+  font-size:16px;
+
+  font-weight:700;
+}
+
+.login-link{
+
+  text-align:center;
+
+  margin-top:25px;
+}
+
+.login-link a{
+
+  text-decoration:none;
+
+  color:#6C3BFF;
+
+  font-weight:700;
+}

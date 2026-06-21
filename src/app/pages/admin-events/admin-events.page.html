@@ -1,0 +1,88 @@
+<ion-content fullscreen>
+
+  <div class="admin-logo">
+
+    <img
+      src="assets/logo/icon-kecil.png">
+
+  </div>
+
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      routerLink="/pages/admin-dashboard">
+
+      <ion-icon
+        name="arrow-back-outline">
+      </ion-icon>
+
+    </ion-button>
+
+    <div>
+
+      <h1>Kelola Event</h1>
+
+      <p>Manajemen seluruh event Eventix</p>
+
+    </div>
+
+  </div>
+
+  <div class="action-section">
+
+      <ion-button
+        expand="block"
+        (click)="createEvent()">
+
+        + Tambah Event
+
+      </ion-button>
+
+  </div>
+
+  <div class="event-list">
+
+    <div
+      class="event-card"
+      *ngFor="let event of events">
+
+      <h3>
+        {{ event.title }}
+      </h3>
+
+      <p>
+        {{ event.start_date | date:'dd MMM yyyy' }}
+      </p>
+
+      <p>
+        {{ event.location }}
+      </p>
+
+      <div class="buttons">
+
+        <ion-button
+          size="small"
+          color="warning"
+          (click)="editEvent(event)">
+
+          Edit
+
+        </ion-button>
+
+        <ion-button
+          size="small"
+          color="danger"
+          (click)="deleteEvent(event.id)">
+
+          Delete
+
+        </ion-button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</ion-content>

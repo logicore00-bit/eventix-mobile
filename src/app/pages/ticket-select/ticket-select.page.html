@@ -1,0 +1,75 @@
+<ion-content fullscreen class="ticket-page">
+
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      onclick="history.back()">
+
+      <ion-icon
+        name="arrow-back-outline">
+      </ion-icon>
+
+    </ion-button>
+
+    <h2>Pilih Tiket</h2>
+
+  </div>
+
+  <!-- TICKET LIST -->
+
+  <div class="ticket-list">
+
+    <div
+      *ngFor="let ticket of categories"
+      class="ticket-card"
+      [class.active]="selectedTicket?.id === ticket.id"
+      (click)="selectTicket(ticket)">
+
+      <div>
+
+        <h3>{{ ticket.name }}</h3>
+
+        <p>
+          Kuota: {{ ticket.quota }}
+        </p>
+
+      </div>
+
+      <div class="price">
+
+        <h4>
+          Rp{{ ticket.price | number }}
+        </h4>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="bottom-section">
+
+    <div class="total">
+
+      <p>Total</p>
+
+      <h2>{{ totalPrice }}</h2>
+
+    </div>
+
+    <ion-button
+      expand="block"
+      [routerLink]="[
+        '/pages/seat-select',
+        eventId,
+        selectedTicket?.id
+      ]">
+
+      Pilih Seat
+
+    </ion-button>
+
+  </div>
+
+</ion-content>

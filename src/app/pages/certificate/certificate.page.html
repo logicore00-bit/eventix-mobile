@@ -1,0 +1,60 @@
+<ion-content fullscreen class="certificate-page">
+
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      routerLink="/pages/profile">
+
+      <ion-icon name="arrow-back-outline"></ion-icon>
+
+    </ion-button>
+
+    <h2>Sertifikat</h2>
+
+  </div>
+
+  <div class="certificate-card">
+
+    <h1>CERTIFICATE</h1>
+
+    <p>Diberikan kepada</p>
+
+    <h2>
+      {{ ticket?.registration?.user?.name }}
+    </h2>
+
+    <p>Telah mengikuti</p>
+
+    <h3>
+      {{ ticket?.registration?.event?.title }}
+    </h3>
+
+    <span>
+      {{ ticket?.registration?.event?.start_date | date:'dd MMMM yyyy' }}
+    </span>
+
+  </div>
+
+    <div class="button-section">
+
+      <ion-button
+        expand="block"
+        (click)="generateCertificate()">
+
+        Generate Sertifikat
+
+      </ion-button>
+
+    <ion-button
+      expand="block"
+      fill="outline"
+      (click)="downloadPdf()">
+
+      Download PDF
+
+    </ion-button>
+
+    </div>
+
+</ion-content>

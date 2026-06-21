@@ -1,0 +1,162 @@
+.profile-page {
+
+  --background: #F4F5FA;
+
+  .profile-header {
+
+    padding: 50px 20px 30px;
+
+    text-align: center;
+
+    .profile-image {
+
+      width: 120px;
+      height: 120px;
+
+      border-radius: 50%;
+
+      border: 5px solid white;
+
+      object-fit: cover;
+
+      box-shadow:
+        0 15px 35px rgba(108,59,255,0.12),
+        0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-top: 15px;
+    }
+
+    p {
+      color: #777;
+    }
+  }
+
+  .menu-list {
+    padding: 0 20px;
+  }
+
+  .menu-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 20px;
+
+    margin-bottom: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow:
+      0 15px 35px rgba(108,59,255,0.08),
+      0 8px 20px rgba(0,0,0,0.08);
+
+    .left {
+
+      display: flex;
+      align-items: center;
+
+      gap: 15px;
+    }
+
+    .icon {
+
+      width: 55px;
+      height: 55px;
+
+      border-radius: 18px;
+
+      background: rgba(108,59,255,.12);
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:24px;
+    }
+
+    h3{
+      font-size:18px;
+      font-weight:600;
+    }
+  }
+}
+
+.bottom-nav{
+
+  position:fixed;
+
+  bottom:0;
+
+  left:0;
+
+  right:0;
+
+  height:82px;
+
+  background:white;
+
+  display:flex;
+
+  justify-content:space-around;
+
+  align-items:center;
+
+  border-top-left-radius:24px;
+
+  border-top-right-radius:24px;
+
+  box-shadow:
+    0 -10px 30px rgba(0,0,0,.08);
+
+  z-index:9999;
+}
+
+.bottom-nav a{
+
+  flex:1;
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-decoration:none;
+
+  color:#888;
+
+  font-size:11px;
+
+  gap:4px;
+}
+
+.bottom-nav ion-icon{
+
+  font-size:24px;
+}
+
+.bottom-nav a.active{
+
+  color:#6C3BFF;
+
+  font-weight:700;
+}
+
+.bottom-nav a.active ion-icon{
+
+  color:#6C3BFF;
+}
+
+ion-content{
+
+  --padding-bottom:95px;
+}

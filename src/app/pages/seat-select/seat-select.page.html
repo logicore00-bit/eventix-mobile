@@ -1,0 +1,57 @@
+<ion-content fullscreen class="seat-page">
+
+  <div class="header">
+
+    <h2>Pilih Seat</h2>
+
+    <p>
+      Event {{ eventId }}
+    </p>
+
+  </div>
+
+  <div class="screen">
+
+    STAGE
+
+  </div>
+
+  <div class="seat-grid">
+
+    <div
+      *ngFor="let seat of seats"
+      class="seat"
+      [class.active]="selectedSeat === seat"
+      (click)="selectSeat(seat)">
+
+      {{ seat }}
+
+    </div>
+
+  </div>
+
+  <div class="bottom">
+
+    <h3>
+
+      Seat:
+      {{ selectedSeat || '-' }}
+
+    </h3>
+
+    <ion-button
+      expand="block"
+      [routerLink]="[
+        '/pages/payment',
+        eventId,
+        categoryId,
+        selectedSeat
+      ]">
+
+      Lanjut
+
+    </ion-button>
+
+  </div>
+
+</ion-content>

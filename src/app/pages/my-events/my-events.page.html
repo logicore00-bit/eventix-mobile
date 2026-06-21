@@ -1,0 +1,29 @@
+<ion-content>
+
+  <div class="header">
+
+    <h2>Riwayat Event</h2>
+
+  </div>
+
+  <div
+    class="card"
+    *ngFor="let item of events">
+
+    <h3>
+      {{ item.event.title }}
+    </h3>
+
+    <p>
+      Kategori:
+      {{ item.category.name }}
+    </p>
+
+    <p>
+      Status:
+      {{ item.status }}
+    </p>
+
+  </div>
+
+</ion-content>

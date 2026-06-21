@@ -1,0 +1,71 @@
+<ion-content fullscreen>
+
+  <div class="admin-logo">
+
+    <img
+      src="assets/logo/icon-kecil.png">
+
+  </div>
+  
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      routerLink="/pages/admin-dashboard">
+
+      <ion-icon
+        name="arrow-back-outline">
+      </ion-icon>
+
+    </ion-button>
+
+    <div>
+
+      <h1>Lucky Draw Admin</h1>
+
+      <p>Kelola dan undi peserta</p>
+
+    </div>
+
+  </div>
+
+  <div class="winner-card">
+
+    <h3>Pemenang Terakhir</h3>
+
+    <h1>
+
+      {{ winner?.user?.name || 'Belum Ada Pemenang' }}
+
+    </h1>
+
+  </div>
+
+  <div class="participant-list">
+
+    <div
+      class="participant-card"
+      *ngFor="let draw of draws">
+
+      <div>
+
+        <h3>{{ draw.title }}</h3>
+
+        <p>{{ draw.prize }}</p>
+
+      </div>
+
+      <ion-button
+        size="small"
+        color="success"
+        (click)="drawWinner(draw)">
+
+        Undi
+
+      </ion-button>
+
+    </div>
+
+  </div>
+
+</ion-content>

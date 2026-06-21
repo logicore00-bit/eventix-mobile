@@ -1,0 +1,85 @@
+.payment-page {
+
+  --background: #F4F5FA;
+
+  .header {
+
+    padding: 20px;
+
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    h2{
+      font-size:28px;
+      font-weight:700;
+    }
+  }
+
+  .summary-card {
+
+    margin:20px;
+
+    padding:25px;
+
+    background:white;
+
+    border-radius:24px;
+
+    box-shadow:
+      0 15px 35px rgba(108,59,255,.08),
+      0 8px 20px rgba(0,0,0,.08);
+
+    h1{
+      color:#6C3BFF;
+      margin-top:15px;
+    }
+  }
+
+  .section{
+
+    padding:0 20px;
+  }
+
+  .payment-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    cursor:pointer;
+
+    box-shadow:
+      0 10px 25px rgba(108,59,255,.08);
+
+    transition:.2s;
+  }
+
+  .active{
+
+    border:2px solid #6C3BFF;
+  }
+
+  .bottom-section{
+
+    padding:20px;
+
+    ion-button{
+
+      --background:#6C3BFF;
+
+      height:55px;
+
+      --border-radius:18px;
+    }
+  }
+}
+
+ion-content{
+  --padding-bottom:100px;
+}

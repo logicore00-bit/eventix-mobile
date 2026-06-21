@@ -1,0 +1,96 @@
+<ion-content fullscreen class="payment-page">
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      routerLink="/pages/seat-select">
+
+      <ion-icon
+        name="arrow-back-outline">
+      </ion-icon>
+
+    </ion-button>
+
+    <h2>Pembayaran</h2>
+
+  </div>
+
+  <!-- ORDER SUMMARY -->
+
+    <div class="summary-card">
+
+      <h3>Event {{ eventId }}</h3>
+
+      <p>
+        {{ category?.name }}
+        • Seat {{ seat }}
+      </p>
+
+      <h1>
+        Rp{{ category?.price | number }}
+      </h1>
+
+    </div>
+
+  <!-- PAYMENT METHOD -->
+
+  <div class="section">
+
+    <h3>Metode Pembayaran</h3>
+
+    <div
+      class="payment-card"
+      [class.active]="selectedPayment === 'qris'"
+      (click)="selectedPayment = 'qris'">
+
+      <span>📱 QRIS</span>
+
+    </div>
+
+    <div
+      class="payment-card"
+      [class.active]="selectedPayment === 'dana'"
+      (click)="selectedPayment = 'dana'">
+
+      <span>💙 Dana</span>
+
+    </div>
+
+    <div
+      class="payment-card"
+      [class.active]="selectedPayment === 'ovo'"
+      (click)="selectedPayment = 'ovo'">
+
+      <span>💜 OVO</span>
+
+    </div>
+
+    <div
+      class="payment-card"
+      [class.active]="selectedPayment === 'gopay'"
+      (click)="selectedPayment = 'gopay'">
+
+      <span>🟢 GoPay</span>
+
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+
+    <div class="bottom-section">
+
+      <ion-button
+        expand="block"
+        (click)="bayar()">
+
+        Bayar Sekarang
+
+      </ion-button>
+
+    </div>
+
+</ion-content>

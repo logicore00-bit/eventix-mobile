@@ -1,0 +1,75 @@
+<ion-content fullscreen class="auth-page">
+
+  <div class="container">
+
+    <div class="logo-section">
+
+      <img
+        src="assets/logo/login.png"
+        alt="Eventix Logo"
+      />
+
+    </div>
+
+    <div class="top-section">
+
+      <h1>Selamat Datang 👋</h1>
+
+      <p>
+        Masuk untuk melanjutkan pengalamanmu di Eventix.
+      </p>
+
+    </div>
+
+    <div class="form-section">
+
+    <ion-item lines="none">
+      <ion-input
+        [(ngModel)]="login"
+        placeholder="Email atau Nomor Telepon">
+      </ion-input>
+    </ion-item>
+
+    <ion-item lines="none">
+      <ion-input
+        [(ngModel)]="password"
+        type="password"
+        placeholder="Password">
+      </ion-input>
+
+      <div class="forgot-link">
+        <a routerLink="/pages/forgot-password">
+          Lupa Password?
+        </a>
+      </div>
+    </ion-item>
+
+    <ion-button
+      expand="block"
+      (click)="onLogin()">
+
+      Masuk
+
+    </ion-button>
+
+    </div>
+
+    <div class="bottom-text">
+
+   <p>
+
+  Belum punya akun?
+
+  <span routerLink="/pages/register">
+
+    Daftar
+
+  </span>
+
+</p>
+
+    </div>
+
+  </div>
+
+</ion-content>

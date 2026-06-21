@@ -1,0 +1,59 @@
+.seat-page {
+
+  padding: 20px;
+}
+
+.screen {
+
+  background: #111;
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  margin: 20px;
+}
+
+.seat-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, 1fr);
+
+  gap: 10px;
+
+  padding: 20px;
+}
+
+.seat {
+
+  height: 50px;
+
+  border-radius: 10px;
+
+  background: #ececec;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.seat.active {
+
+  background: #6c3cff;
+
+  color: white;
+}
+
+.bottom {
+
+  padding: 20px;
+}

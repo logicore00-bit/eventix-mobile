@@ -1,0 +1,181 @@
+<ion-content fullscreen class="lucky-page">
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+    <h1>Lucky Draw 🎁</h1>
+
+    <p>
+      Ikuti undian event dan menangkan hadiah menarik!
+    </p>
+
+  </div>
+
+  <!-- BANNER -->
+
+  <div class="banner">
+
+    <div class="overlay">
+
+      <h2>Grand Prize</h2>
+
+      <h1>iPhone 16 Pro</h1>
+
+      <p>Pengundian: 10 Juni 2026</p>
+
+    </div>
+
+  </div>
+
+  <!-- DRAW LIST -->
+
+  <div class="section">
+
+    <h3>Undian Aktif</h3>
+
+    <!-- CARD 1 -->
+<div
+  class="draw-card"
+  *ngFor="let draw of draws"
+>
+
+  <div class="left">
+
+    <div class="gift-icon">
+      🎁
+    </div>
+
+    <div>
+
+      <h4>
+        {{ draw.title }}
+      </h4>
+
+      <p>
+        Hadiah: {{ draw.prize }}
+      </p>
+
+    </div>
+
+  </div>
+
+  <ion-button
+    size="small"
+    color="success"
+    disabled
+    *ngIf="joinedDraws.includes(draw.id)"
+  >
+    ✓ Terdaftar
+  </ion-button>
+
+  <ion-button
+    size="small"
+    *ngIf="!joinedDraws.includes(draw.id)"
+    (click)="joinDraw(draw.id)"
+  >
+    Ikut
+  </ion-button>
+
+</div>
+
+</div>
+
+<!-- WINNER -->
+
+<div class="section">
+
+  <h3>Pemenang Terbaru</h3>
+
+  <div
+    class="winner-card"
+    *ngIf="winner">
+
+    <div class="avatar">
+      👑
+    </div>
+
+    <div>
+
+      <h4>
+        {{ winner.user.name }}
+      </h4>
+
+      <p>
+        Memenangkan
+        {{ winner.lucky_draw.prize }}
+      </p>
+
+    </div>
+
+  </div>
+
+  <div
+    class="winner-card"
+    *ngIf="!winner">
+
+    <div class="avatar">
+      👑
+    </div>
+
+    <div>
+
+      <h4>
+        Belum Ada Pemenang
+      </h4>
+
+      <p>
+        Menunggu pengundian lucky draw
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="bottom-nav">
+
+  <a routerLink="/pages/home">
+
+    <ion-icon name="home-outline"></ion-icon>
+
+    <span>Home</span>
+
+  </a>
+
+  <a routerLink="/pages/my-ticket">
+
+    <ion-icon name="ticket-outline"></ion-icon>
+
+    <span>Tiket</span>
+
+  </a>
+
+  <a routerLink="/pages/lucky-draw">
+
+    <ion-icon name="gift-outline"></ion-icon>
+
+    <span>Lucky Draw</span>
+
+  </a>
+
+  <a routerLink="/pages/notifications">
+
+    <ion-icon name="notifications-outline"></ion-icon>
+
+    <span>Notif</span>
+
+  </a>
+
+  <a routerLink="/pages/profile">
+
+    <ion-icon name="person-outline"></ion-icon>
+
+    <span>Profil</span>
+
+  </a>
+
+</div>
+
+</ion-content>

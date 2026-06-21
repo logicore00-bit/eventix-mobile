@@ -1,0 +1,177 @@
+<ion-content fullscreen class="profile-page">
+
+  <!-- HEADER -->
+
+  <div class="profile-header">
+
+    <img
+      src="https://i.pravatar.cc/200"
+      class="profile-image"
+    />
+
+    <h1>
+      {{ user?.name }}
+    </h1>
+
+    <p>
+      {{ user?.email }}
+    </p>
+
+    <p>
+      {{ user?.phone }}
+    </p>
+
+  </div>
+
+  <!-- MENU -->
+
+  <div class="menu-list">
+
+    <!-- TIKET -->
+
+    <div
+      class="menu-card"
+      routerLink="/pages/my-ticket">
+
+      <div class="left">
+
+        <div class="icon">
+          🎫
+        </div>
+
+        <h3>Tiket Saya</h3>
+
+      </div>
+
+      <ion-icon
+        name="chevron-forward-outline">
+      </ion-icon>
+
+    </div>
+
+    <!-- CERTIFICATE -->
+
+  <div
+    class="menu-card"
+    routerLink="/pages/certificate">
+
+    <div class="left">
+
+      <div class="icon purple">
+        📜
+      </div>
+
+      <h3>Sertifikat</h3>
+
+    </div>
+
+    <ion-icon
+      name="chevron-forward-outline">
+    </ion-icon>
+
+  </div>
+
+    <!-- HISTORY -->
+
+        <div
+      class="menu-card"
+      routerLink="/pages/my-events"
+    >
+
+      <div class="left">
+
+        <div class="icon green">
+          🕒
+        </div>
+
+        <h3>Riwayat Event</h3>
+
+      </div>
+
+      <ion-icon
+        name="chevron-forward-outline">
+      </ion-icon>
+
+    </div>
+
+    <!-- SETTINGS -->
+
+    <div class="menu-card">
+
+      <div class="left">
+
+        <div class="icon orange">
+          ⚙️
+        </div>
+
+        <h3>Pengaturan</h3>
+
+      </div>
+
+      <ion-icon
+        name="chevron-forward-outline">
+      </ion-icon>
+
+    </div>
+
+  </div>
+
+  <!-- LOGOUT -->
+
+  <div class="logout-section">
+
+    <ion-button
+      expand="block"
+      color="danger"
+      (click)="logout()">
+
+      Logout
+
+    </ion-button>
+
+  </div>
+<div class="bottom-nav">
+
+  <a routerLink="/pages/home">
+
+    <ion-icon name="home-outline"></ion-icon>
+
+    <span>Home</span>
+
+  </a>
+
+  <a routerLink="/pages/my-ticket">
+
+    <ion-icon name="ticket-outline"></ion-icon>
+
+    <span>Tiket</span>
+
+  </a>
+
+  <a routerLink="/pages/lucky-draw">
+
+    <ion-icon name="gift-outline"></ion-icon>
+
+    <span>Lucky Draw</span>
+
+  </a>
+
+  <a routerLink="/pages/notifications">
+
+    <ion-icon name="notifications-outline"></ion-icon>
+
+    <span>Notif</span>
+
+  </a>
+
+  <a routerLink="/pages/profile">
+
+    <ion-icon name="person-outline"></ion-icon>
+
+    <span>Profil</span>
+
+  </a>
+
+</div>
+
+</ion-content>

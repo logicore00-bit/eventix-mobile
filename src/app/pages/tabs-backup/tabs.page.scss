@@ -1,0 +1,70 @@
+ion-tabs {
+
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+}
+
+/* ROUTER CONTENT */
+
+ion-router-outlet {
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  padding-bottom: 100px;
+}
+
+/* NAVBAR */
+
+ion-tab-bar {
+
+  --background: white;
+
+  position: fixed;
+
+  left: 15px;
+  right: 15px;
+  bottom: 15px;
+
+  height: 72px;
+
+  border-radius: 24px;
+
+  padding: 8px;
+
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.12);
+
+  border: none;
+
+  z-index: 9999;
+}
+
+/* BUTTON */
+
+ion-tab-button {
+
+  --color: #999;
+
+  --color-selected: #6C3BFF;
+
+  border-radius: 16px;
+
+  transition: 0.2s;
+
+  ion-icon {
+
+    font-size: 22px;
+  }
+
+  ion-label {
+
+    font-size: 11px;
+
+    margin-top: 4px;
+  }
+}

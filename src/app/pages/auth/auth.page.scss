@@ -1,0 +1,116 @@
+.auth-page {
+
+  --background: #F7F7FC;
+
+  .container {
+
+    padding: 40px 24px;
+  }
+
+  .logo-section {
+
+    text-align: center;
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+
+  .logo-section img {
+
+    width: 220px;
+
+    height: auto;
+  }
+
+  .top-section {
+
+    margin-bottom: 40px;
+
+    h1 {
+
+      font-size: 32px;
+      font-weight: 700;
+
+      color: #111;
+
+      margin-bottom: 10px;
+    }
+
+    p {
+
+      color: #666;
+      line-height: 1.7;
+    }
+  }
+
+  .form-section {
+
+    ion-item {
+
+      --background: white;
+
+      border-radius: 16px;
+
+      margin-bottom: 20px;
+
+      --padding-start: 18px;
+
+      box-shadow:
+        0 12px 30px rgba(108,59,255,.08),
+        0 6px 15px rgba(0,0,0,.08);
+    }
+
+    ion-input {
+
+      height: 55px;
+    }
+
+    ion-button {
+
+      margin-top: 25px;
+
+      --background: #6C3BFF;
+
+      height: 55px;
+
+      font-size: 16px;
+      font-weight: 700;
+
+      --border-radius: 16px;
+    }
+  }
+
+  .bottom-text {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    p {
+
+      color: #666;
+    }
+
+    span {
+
+      color: #6C3BFF;
+      font-weight: 700;
+    }
+  }
+}
+
+.forgot-link{
+
+  text-align:right;
+
+  margin-bottom:15px;
+}
+
+.forgot-link a{
+
+  text-decoration:none;
+
+  color:#6C3BFF;
+
+  font-weight:600;
+}

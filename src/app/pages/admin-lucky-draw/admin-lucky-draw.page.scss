@@ -1,0 +1,54 @@
+ion-content{
+  --background:#F4F5FA;
+}
+
+.winner-card,
+.participant-card{
+
+  background:white;
+
+  border-radius:28px;
+
+  padding:22px;
+
+  margin:20px;
+
+  box-shadow:
+    0 20px 40px rgba(108,59,255,.10),
+    0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.button-section{
+  padding:0 20px;
+}
+
+.button-section ion-button{
+
+  height:55px;
+
+  --background:#6C3BFF;
+
+  --border-radius:18px;
+
+  font-weight:700;
+}
+
+.admin-logo{
+
+  display:flex;
+
+  justify-content:center;
+
+  padding-top:20px;
+}
+
+.admin-logo img{
+
+  width:50px;
+
+  filter:
+    drop-shadow(
+      0 8px 20px rgba(108,59,255,.25)
+    );
+}

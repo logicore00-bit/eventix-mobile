@@ -1,0 +1,75 @@
+<ion-content fullscreen>
+
+  <div class="admin-logo">
+
+    <img
+      src="assets/logo/icon-kecil.png">
+
+  </div>
+
+  <div class="header">
+
+    <ion-button
+      fill="clear"
+      routerLink="/pages/admin-dashboard">
+
+      <ion-icon
+        name="arrow-back-outline">
+      </ion-icon>
+
+    </ion-button>
+
+    <div>
+
+      <h1>Kelola User</h1>
+
+      <p>Daftar pengguna Eventix</p>
+
+    </div>
+
+  </div>
+
+  <div class="user-list">
+
+      <div
+        class="user-card"
+        *ngFor="let user of users">
+
+        <div class="left">
+
+          <div class="avatar">
+
+            {{ user.name.charAt(0) }}
+
+          </div>
+
+          <div>
+
+            <h3>{{ user.name }}</h3>
+
+            <p>{{ user.email }}</p>
+
+          </div>
+
+        </div>
+
+        <div class="role">
+
+          {{ user.role }}
+
+        </div>
+
+        <ion-button
+          size="small"
+          color="danger"
+          (click)="deleteUser(user.id)">
+
+          Hapus
+
+        </ion-button>
+
+      </div>
+
+  </div>
+
+</ion-content>

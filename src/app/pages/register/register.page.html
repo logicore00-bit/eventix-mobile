@@ -1,0 +1,102 @@
+<ion-content fullscreen class="register-page">
+
+  <div class="container">
+
+    <!-- LOGO -->
+
+    <div class="logo-section">
+
+      <img
+        src="assets/logo/login.png"
+        alt="Eventix">
+
+    </div>
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+      <h1>Buat Akun Baru</h1>
+
+      <p>
+        Daftar sekarang dan nikmati pengalaman terbaik bersama Eventix.
+      </p>
+
+    </div>
+
+    <!-- FORM -->
+
+    <ion-item lines="none">
+
+    <ion-input
+      [(ngModel)]="name"
+      placeholder="Nama Lengkap">
+    </ion-input>
+
+    </ion-item>
+
+    <ion-item lines="none">
+
+    <ion-input
+      [(ngModel)]="email"
+      type="email"
+      placeholder="Email">
+    </ion-input>
+
+    </ion-item>
+
+        <ion-item lines="none">
+
+      <ion-input
+        [(ngModel)]="phone"
+        type="tel"
+        placeholder="Nomor Telepon">
+      </ion-input>
+
+    </ion-item>
+
+    <ion-item lines="none">
+
+    <ion-input
+      [(ngModel)]="password"
+      type="password"
+      placeholder="Password">
+    </ion-input>
+
+    </ion-item>
+
+    <ion-item lines="none">
+
+    <ion-input
+      [(ngModel)]="confirmPassword"
+      type="password"
+      placeholder="Konfirmasi Password">
+    </ion-input>
+
+    </ion-item>
+
+    <!-- BUTTON -->
+
+    <ion-button
+      expand="block"
+      (click)="onRegister()">
+
+      Daftar
+
+    </ion-button>
+
+    <!-- LOGIN LINK -->
+
+    <div class="login-link">
+
+      <a routerLink="/pages/auth">
+
+        Sudah punya akun? Masuk
+
+      </a>
+
+    </div>
+
+  </div>
+
+</ion-content>

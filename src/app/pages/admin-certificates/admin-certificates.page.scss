@@ -1,0 +1,62 @@
+ion-content{
+  --background:#F4F5FA;
+}
+
+.header{
+  padding:25px;
+}
+
+.certificate-list{
+  padding:20px;
+}
+
+.certificate-card{
+
+  background:white;
+
+  border-radius:28px;
+
+  padding:24px;
+
+  margin-bottom:20px;
+
+  box-shadow:
+    0 20px 40px rgba(108,59,255,.10),
+    0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.actions{
+
+  display:flex;
+
+  gap:10px;
+
+  margin-top:18px;
+}
+
+.actions ion-button{
+
+  --border-radius:14px;
+
+  font-weight:700;
+}
+
+.admin-logo{
+
+  display:flex;
+
+  justify-content:center;
+
+  padding-top:20px;
+}
+
+.admin-logo img{
+
+  width:50px;
+
+  filter:
+    drop-shadow(
+      0 8px 20px rgba(108,59,255,.25)
+    );
+}
